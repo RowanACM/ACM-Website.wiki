@@ -1,7 +1,7 @@
 #git Tutorial Page
 ***
 
-[Go Back to Home Page](github.com/RowanACM/ACM-Website/wiki)
+[Go Back to Home Page](/RowanACM/ACM-Website/wiki)
 
 This Page is to help you understand the basics of git.
 
