@@ -4,6 +4,7 @@
 [Go Back to Home Page](/RowanACM/ACM-Website/wiki)
 
 This Page is to help you understand the basics of git.
+[Download git here](https://git-scm.com/downloads)
 
 **git init**
 ***
