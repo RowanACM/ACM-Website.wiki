@@ -51,8 +51,16 @@ origin refers to the repository you are requesting from and master is the local 
 This git command makes your local copy up to date with the origin repository. It will update and add and remove all files necessary to and from your local machine. with newer versions of git specifying origin and master may be unnecessary, so you would only need to say:
 
 ```
-git pull
+$ git pull
 ```
+There is a common flag used when updating your local workspace with repository code after you have made changes in your workspace that you want to keep. That is:
+
+```
+$ git pull --rebase
+```
+
+This tells git to pull the files from the repository and then lay all of you changes on top of it. This is helpful because in order to update your changes onto the reposiory your local workspace must be completely upto date for everything that you are not changing. This is commonly run before making a push or merging.
+
 
 **git add**
 ***
