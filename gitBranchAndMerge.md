@@ -57,6 +57,7 @@ $ git branch --edit-description branchName
 This is usefull for if you want to explain in more detail what the branch is for and you think the name wont just sufice. It allows others who might look at the branch later the ability to better understand what is going on with your branch so they can make merge descisions better.
 
 [More Info on git branch](https://git-scm.com/docs/git-branch)
+***
 
 **git merge**
 ***
@@ -92,3 +93,4 @@ $ git merge --abort
 Incase a problem has occured during the merge and you need to revert to a pre merge state this is the command that you would use. This attempts to bring you back to when you had both branches seprate without the merge. Sometimes we cant resolve a merge error so we have to do this and find a way around it.
 
 [More Info on git merge](https://git-scm.com/docs/git-merge)
+***
