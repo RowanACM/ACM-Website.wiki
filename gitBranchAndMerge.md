@@ -40,13 +40,13 @@ $ git branch --move old new
 This allows you to change the name of a branch to something else. You would use this in the case that the branch is now for doing something else and you want the name to reflect what it does. generally branch names should reflect what the branch is for.
 
 ```
-$ git branch -f
+$ git branch -f branchName
 ```
 
 or
 
 ```
-$ git branch --force
+$ git branch --force branchName
 ```
 
 This resets your branch to the way it was when you created it. use this only if you nade a fatal mistake that can only be corrected that way or you are no longer working on what it was originally for but you will still use the branch for something else. You would then generally change the name of the branch too.
